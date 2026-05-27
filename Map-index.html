@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d2dc4047b8f78253d489dfd17252d26c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d2dc4047b8f78253d489dfd17252d26c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d2dc4047b8f78253d489dfd17252d26c = L.map(
+                "map_d2dc4047b8f78253d489dfd17252d26c",
+                {
+                    center: [13.96552, 100.587447],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_01a82e832a2c4d5c07b11d30f52f31a4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_01a82e832a2c4d5c07b11d30f52f31a4.addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var tile_layer_ec5331d5a1f182a24b33470696b9d36a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ec5331d5a1f182a24b33470696b9d36a.addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var tile_layer_a582dbe97f92da0f6c26b5d817f0df65 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a582dbe97f92da0f6c26b5d817f0df65.addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var tile_layer_5691294be5ee3c76d09871c1a23800c7 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5691294be5ee3c76d09871c1a23800c7.addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var tile_layer_31e2a479ee1f94d3f674416228f81e9c = L.tileLayer(
+                "https://mt1.google.com/vt/lyrs=y\u0026x={x}\u0026y={y}\u0026z={z}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Google",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_31e2a479ee1f94d3f674416228f81e9c.addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var marker_64596acfcf76a397d70878b00214f1f0 = L.marker(
+                [13.96552, 100.587447],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_2fe4903de1db66d52c2ab1c460f2660a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5562ec6cad1ac61e195cb7796c331bd2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04707c2a7aea326d4f4b8899f4c8d43b = $(`<div id="html_04707c2a7aea326d4f4b8899f4c8d43b" style="width: 100.0%; height: 100.0%;"><b>มหาวิทยาลัยรังสิต</b><br>Rangsit University</div>`)[0];
+                popup_5562ec6cad1ac61e195cb7796c331bd2.setContent(html_04707c2a7aea326d4f4b8899f4c8d43b);
+            
+        
+
+        marker_64596acfcf76a397d70878b00214f1f0.bindPopup(popup_5562ec6cad1ac61e195cb7796c331bd2)
+        ;
+
+        
+    
+    
+            marker_64596acfcf76a397d70878b00214f1f0.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_64596acfcf76a397d70878b00214f1f0.setIcon(icon_2fe4903de1db66d52c2ab1c460f2660a);
+            
+    
+            var marker_d994fc1bbe6451873ca96e5b42fa779a = L.marker(
+                [13.9662, 100.5795],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_379f4de9fcca058699d91e6910073b38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a51ee251f88414715c009baa24689f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_999bc54ebeabfe73fd97ee69322dad6f = $(`<div id="html_999bc54ebeabfe73fd97ee69322dad6f" style="width: 100.0%; height: 100.0%;"><b>เซ็นทรัล ลาดพร้าว</b><br>ห้างสรรพสินค้า</div>`)[0];
+                popup_4a51ee251f88414715c009baa24689f7.setContent(html_999bc54ebeabfe73fd97ee69322dad6f);
+            
+        
+
+        marker_d994fc1bbe6451873ca96e5b42fa779a.bindPopup(popup_4a51ee251f88414715c009baa24689f7)
+        ;
+
+        
+    
+    
+            marker_d994fc1bbe6451873ca96e5b42fa779a.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d994fc1bbe6451873ca96e5b42fa779a.setIcon(icon_379f4de9fcca058699d91e6910073b38);
+            
+    
+            var marker_67f88ca9f5206d8cfe7ba15a40e507e5 = L.marker(
+                [13.9629, 100.5852],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_90bbda55e39948f3d1e89e266101af45 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "train",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_934b99544d3a67d0027bde03d681de77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91ca3d7d17606adeef9269b1e3dfaf66 = $(`<div id="html_91ca3d7d17606adeef9269b1e3dfaf66" style="width: 100.0%; height: 100.0%;"><b>สถานี BTS หมอชิต</b><br>รถไฟฟ้าสายสุขุมวิท</div>`)[0];
+                popup_934b99544d3a67d0027bde03d681de77.setContent(html_91ca3d7d17606adeef9269b1e3dfaf66);
+            
+        
+
+        marker_67f88ca9f5206d8cfe7ba15a40e507e5.bindPopup(popup_934b99544d3a67d0027bde03d681de77)
+        ;
+
+        
+    
+    
+            marker_67f88ca9f5206d8cfe7ba15a40e507e5.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67f88ca9f5206d8cfe7ba15a40e507e5.setIcon(icon_90bbda55e39948f3d1e89e266101af45);
+            
+    
+            var marker_5d89facb83c7a9576a45c4890a7d4cc0 = L.marker(
+                [13.9638, 100.5861],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_73ebe1f80ab2d0e21348c26610e3ffa4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "subway",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_065fe905d1c4deb0ee6cbbddc83bfdf6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d5846c4b1c7d46d7b18a4097d79ad9e = $(`<div id="html_3d5846c4b1c7d46d7b18a4097d79ad9e" style="width: 100.0%; height: 100.0%;"><b>สถานี MRT พหลโยธิน</b><br>รถไฟฟ้าใต้ดิน</div>`)[0];
+                popup_065fe905d1c4deb0ee6cbbddc83bfdf6.setContent(html_3d5846c4b1c7d46d7b18a4097d79ad9e);
+            
+        
+
+        marker_5d89facb83c7a9576a45c4890a7d4cc0.bindPopup(popup_065fe905d1c4deb0ee6cbbddc83bfdf6)
+        ;
+
+        
+    
+    
+            marker_5d89facb83c7a9576a45c4890a7d4cc0.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d89facb83c7a9576a45c4890a7d4cc0.setIcon(icon_73ebe1f80ab2d0e21348c26610e3ffa4);
+            
+    
+            var marker_2d7d399cc198e022f76ee58da5b767de = L.marker(
+                [13.963, 100.5905],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_20dd2681739c05db7fa85770a2478925 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "tree",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_511ba94315c7de4cdab2c76e32e23ac9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ad2e40224da1a960b33502a80c064d1 = $(`<div id="html_3ad2e40224da1a960b33502a80c064d1" style="width: 100.0%; height: 100.0%;"><b>สวนจตุจักร</b><br>สวนสาธารณะขนาดใหญ่</div>`)[0];
+                popup_511ba94315c7de4cdab2c76e32e23ac9.setContent(html_3ad2e40224da1a960b33502a80c064d1);
+            
+        
+
+        marker_2d7d399cc198e022f76ee58da5b767de.bindPopup(popup_511ba94315c7de4cdab2c76e32e23ac9)
+        ;
+
+        
+    
+    
+            marker_2d7d399cc198e022f76ee58da5b767de.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d7d399cc198e022f76ee58da5b767de.setIcon(icon_20dd2681739c05db7fa85770a2478925);
+            
+    
+            var marker_303cabe99768fb26ab884356aa81502f = L.marker(
+                [13.9668, 100.5912],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_b7519e7c8b9825162a09a0d0e7ddec73 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "shopping-bag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_905e3e79e1fa4ae52b88f5ee6b443a3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff173c2352e5dbaf830ebecdd40502a5 = $(`<div id="html_ff173c2352e5dbaf830ebecdd40502a5" style="width: 100.0%; height: 100.0%;"><b>ตลาดนัดจตุจักร</b><br>ตลาดนัดสุดสัปดาห์ที่ใหญ่ที่สุด</div>`)[0];
+                popup_905e3e79e1fa4ae52b88f5ee6b443a3b.setContent(html_ff173c2352e5dbaf830ebecdd40502a5);
+            
+        
+
+        marker_303cabe99768fb26ab884356aa81502f.bindPopup(popup_905e3e79e1fa4ae52b88f5ee6b443a3b)
+        ;
+
+        
+    
+    
+            marker_303cabe99768fb26ab884356aa81502f.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_303cabe99768fb26ab884356aa81502f.setIcon(icon_b7519e7c8b9825162a09a0d0e7ddec73);
+            
+    
+            var marker_e86505994770391f476a921cd2e71165 = L.marker(
+                [13.9673, 100.5858],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_3f93bf534d091254f49ff6a390c6363e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "coffee",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85fb618986c7f7360e546c6a0f1251d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b1bbfd38e902f3e51cb54f21eeeb0433 = $(`<div id="html_b1bbfd38e902f3e51cb54f21eeeb0433" style="width: 100.0%; height: 100.0%;"><b>ย่านร้านอาหาร & คาเฟ่</b><br>โซนร้านอาหารถนนพหลโยธิน</div>`)[0];
+                popup_85fb618986c7f7360e546c6a0f1251d6.setContent(html_b1bbfd38e902f3e51cb54f21eeeb0433);
+            
+        
+
+        marker_e86505994770391f476a921cd2e71165.bindPopup(popup_85fb618986c7f7360e546c6a0f1251d6)
+        ;
+
+        
+    
+    
+            marker_e86505994770391f476a921cd2e71165.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e86505994770391f476a921cd2e71165.setIcon(icon_3f93bf534d091254f49ff6a390c6363e);
+            
+    
+            var marker_ed31410dba1751ce019be70180b9ac74 = L.marker(
+                [13.9685, 100.5823],
+                {
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+        
+    
+            var icon_c1563963229d9d3fc627649a1b97b9de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_27fe747cd47012e2700c48d39dee2833 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7fd1ddcb41183d74fa53dadd4b82893 = $(`<div id="html_c7fd1ddcb41183d74fa53dadd4b82893" style="width: 100.0%; height: 100.0%;"><b>สถานีขนส่งหมอชิต</b><br>สถานีขนส่งผู้โดยสาร</div>`)[0];
+                popup_27fe747cd47012e2700c48d39dee2833.setContent(html_c7fd1ddcb41183d74fa53dadd4b82893);
+            
+        
+
+        marker_ed31410dba1751ce019be70180b9ac74.bindPopup(popup_27fe747cd47012e2700c48d39dee2833)
+        ;
+
+        
+    
+    
+            marker_ed31410dba1751ce019be70180b9ac74.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed31410dba1751ce019be70180b9ac74.setIcon(icon_c1563963229d9d3fc627649a1b97b9de);
+            
+    
+            var layer_control_428bbfada3710cbf1b0eef5f74ae4860_layers = {
+                base_layers : {
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e16\u0e19\u0e19\u0e1b\u0e01\u0e15\u0e34" : tile_layer_01a82e832a2c4d5c07b11d30f52f31a4,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e02\u0e32\u0e27" : tile_layer_ec5331d5a1f182a24b33470696b9d36a,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e14\u0e33" : tile_layer_a582dbe97f92da0f6c26b5d817f0df65,
+                    "\u0e20\u0e32\u0e1e\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21 (Esri)" : tile_layer_5691294be5ee3c76d09871c1a23800c7,
+                    "\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21+\u0e16\u0e19\u0e19 (Google Hybrid)" : tile_layer_31e2a479ee1f94d3f674416228f81e9c,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_428bbfada3710cbf1b0eef5f74ae4860 = L.control.layers(
+                layer_control_428bbfada3710cbf1b0eef5f74ae4860_layers.base_layers,
+                layer_control_428bbfada3710cbf1b0eef5f74ae4860_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_d2dc4047b8f78253d489dfd17252d26c);
+
+        
+</script>
+</html>
